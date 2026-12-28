@@ -1,0 +1,12 @@
+.brand-logo{background:#fff;padding:2px;border-radius:50%}.brand-logo img{width:100%;height:100%}
+.hero-bg.slide-a{background:url(assets/front.jpg) center/cover}.hero-bg.slide-b{background:url(assets/reception.jpg) center/cover}.hero-bg.slide-c{background:url(assets/theatre-1.jpg) center 25%/cover}.hero-bg.slide-d{background:url(assets/exam.jpg) center/cover}
+.hero-overlay{background:linear-gradient(90deg,#0a1f38ee,#0a1f3899 55%,#0a1f3833)}
+.section.first{padding-top:140px}.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));column-gap:36px}
+.svc-grid article{border-top:3px solid #00735f;padding:18px 0 34px;display:flex;flex-direction:column;align-items:flex-start}.svc-grid h3{margin:0;font-size:1.3rem}.svc-grid p{flex:1}
+.svc-grid button{background:none;border:1px solid #00735f;color:#00735f;border-radius:8px;padding:10px 18px;font-weight:700}
+.photo{width:100%;max-height:560px;object-fit:cover;border-radius:18px}.beauty{columns:2;font-size:1.15rem;line-height:2.4;max-width:720px}
+.hours{max-width:620px}.hours div{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid #0f2a4a22}.hours dd{margin:0;font-weight:700}
+details{border-bottom:1px solid #0f2a4a22;padding:20px 0;max-width:780px}summary{font-weight:700;cursor:pointer;font-size:1.15rem}
+.booking{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:780px}.booking label{display:grid;gap:6px;font-weight:700}
+.booking input,.booking select,.booking textarea{font:inherit;padding:13px;border:1px solid #9bb0bc;border-radius:8px;width:100%;background:#fff;color:#0f2a4a}.booking .wide{grid-column:1/-1}.booking .check{display:flex;gap:10px;font-weight:400}.booking .check input{width:auto}.booking .btn{justify-content:center;border:0}
+footer a{text-decoration:underline}@media(max-width:600px){.booking{grid-template-columns:1fr}.beauty{columns:1}}

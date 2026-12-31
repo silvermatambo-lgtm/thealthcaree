@@ -1,9 +1,9 @@
 /* Ultra Max 7 Pro Premium — change CACHE_VERSION when deploying a new client version.
    Same-origin static assets are cached; enquiries and external sites are NOT cached. */
-const CACHE_VERSION = 'ultramax7pro-thealthcare-v1';
+const CACHE_VERSION = 'ultramax7pro-thealthcare-v6';
 const APP_CACHE = `${CACHE_VERSION}-static`;
 const PAGE_CACHE = `${CACHE_VERSION}-pages`;
-const ASSETS = ["./", "./about.html", "./assets/client-logo.png", "./assets/doctor.jpg", "./assets/exam.jpg", "./assets/front.jpg", "./assets/icon-180.png", "./assets/icon-192.png", "./assets/icon-512.png", "./assets/icon-maskable.png", "./assets/office.jpg", "./assets/reception.jpg", "./assets/theatre-1.jpg", "./assets/theatre-2.jpg", "./assets/waiting.jpg", "./booking.js", "./chatbot.js", "./clinic.css", "./contact.html", "./faq.html", "./gallery.html", "./index.html", "./manifest.webmanifest", "./master-motion.css", "./offline.html", "./premium.css", "./premium.js", "./pwa.js", "./script.js", "./services.html", "./site-config.js", "./styles.css"];
+const ASSETS = ["./", "./about.html", "./assets/client-logo.png", "./assets/doctor.jpg", "./assets/exam.jpg", "./assets/front.jpg", "./assets/icon-180.png", "./assets/icon-192.png", "./assets/icon-512.png", "./assets/icon-maskable.png", "./assets/office.jpg", "./assets/reception.jpg", "./assets/theatre-1.jpg", "./assets/theatre-2.jpg", "./assets/waiting.jpg", "./booking.js", "./chatbot.js", "./clinic.css", "./contact.html", "./faq.html", "./gallery.html", "./index.html", "./manifest.webmanifest", "./master-motion.css", "./offline.html", "./premium.css", "./premium.js", "./pwa.js", "./script.js", "./services.html", "./site-config.js", "./supabase-config.js", "./portal.html", "./portal.js", "./portal.css", "./styles.css"];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(APP_CACHE).then(cache => cache.addAll(ASSETS)));
 });
